@@ -22,7 +22,7 @@ class LoginController extends Controller
         if (Auth::attempt($credentials)) {
             session()->regenerate();
             session()->flash('success', 'You have successfully logged in!');
-            return to_route('home');
+            return to_route('dashboard');
         }
         session()->flash('error', 'Invalid login or password');
         return back();

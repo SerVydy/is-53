@@ -4,7 +4,7 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>{{ $title }}</title>
-   <script src="{{ asset('tailwindcss.js') }}"></script>
+   <script src="{{ asset('public/tailwindcss.js') }}"></script>
 </head>
 <body class="flex flex-col h-screen">
     @if (session()->has('success'))
